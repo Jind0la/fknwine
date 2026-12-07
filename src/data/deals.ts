@@ -1,4 +1,4 @@
-// Deal-Feed (Stand 03.12.2026 — jede Zeile am Merchant geprüft).
+// Deal-Feed (Stand 07.12.2026 — jede Zeile am Merchant geprüft).
 // Ab Content-Welle 2: Befüllung/Refresh per Cron aus Deal-Quellen-Scannern.
 
 import type { MerchantId } from './merchants';
@@ -38,7 +38,22 @@ export const deals: Deal[] = [
     compareAt: '$96 comparable',
     badge: '66% OFF',
     expires: 'While it lasts',
-    checked: 'Dec 3, 2026',
+    checked: 'Dec 7, 2026',
+    category: 'shop',
+  },
+  {
+    id: 'wtso-poggiocaro-governo-2025',
+    merchantId: 'wtso',
+    path: '/wine-search?terms=poggiocaro',
+    merchantLabel: 'WTSO',
+    title: 'Tenute Poggiocaro Governo all\'Uso Toscano 2025 — $14.99',
+    detail:
+      'Super Tuscan red, 57% off the $35 comparable price listed on the page, 97 points from Luca Maroni. Free shipping on orders $60+, so four bottles clear it; a $2.99 handling fee per order may apply.',
+    price: '$14.99',
+    compareAt: '$35 comparable',
+    badge: '57% OFF',
+    expires: 'While it lasts',
+    checked: 'Dec 7, 2026',
     category: 'shop',
   },
   {
@@ -51,21 +66,8 @@ export const deals: Deal[] = [
     price: '−$20',
     code: 'TINSEL20',
     expires: 'Dec 17, 2026',
-    checked: 'Dec 3, 2026',
+    checked: 'Dec 7, 2026',
     category: 'code',
-  },
-  {
-    id: 'firstleaf-bfcm-12-for-60',
-    merchantId: 'firstleaf',
-    merchantLabel: 'Firstleaf',
-    title: 'Firstleaf: 12 wines for $60 on your first order',
-    detail:
-      'New members get 12 bottles for $60 with free shipping on the first order — the page labels it a BFCM offer running through 12/6. After that the Classic plan runs $16.50 a bottle, deliveries every 2 to 12 weeks, no subscription fees, and a 100% satisfaction guarantee: a bottle you do not enjoy gets replaced in your next club order.',
-    price: '$60 · 12 bottles',
-    badge: 'INTRO OFFER',
-    expires: 'Dec 6, 2026',
-    checked: 'Dec 3, 2026',
-    category: 'club',
   },
   {
     id: 'winc-100-off-intro',
@@ -77,7 +79,7 @@ export const deals: Deal[] = [
     price: '$100 off',
     badge: 'INTRO OFFER',
     code: 'WINC100',
-    checked: 'Dec 3, 2026',
+    checked: 'Dec 7, 2026',
     category: 'club',
   },
 ];
